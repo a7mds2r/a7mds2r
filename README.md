@@ -1,8 +1,9 @@
 <h1 align="center">Hello there 👋 I'm Ahmed El-Sayed Saqr</h1>
 <p align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=32&duration=2500&pause=1000&color=39D0D8&background=0D1117&center=true&vCenter=true&width=900&height=90&letterSpacing=1px&lines=Data+Scientist;Data+Analyst;AI+Researcher;Python+for+Data+Science;Machine+Learning+Research;Optimization+Research)  
----
+ ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=32&duration=2500&pause=1000&color=39D0D8&background=0D1117&center=true&vCenter=true&width=900&height=90&letterSpacing=1px&lines=AI-Assisted+Software+Developer;Web+%26+Mobile+Developer;Data+Analyst;AI+Researcher)
+ 
+ --
 ## 👨‍💻 About Me
 
 Research-oriented Data Scientist and AI Researcher with a background in Computer Engineering and Control Systems. I work with Python, Data Analysis, Machine Learning, Time-Series Forecasting, and Optimization, with a focus on turning data into meaningful insights and developing data-driven solutions.
